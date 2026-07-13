@@ -1,0 +1,55 @@
+body{
+    background:#111;
+    color:#ff00fb;
+    font-family:Consolas, monospace;
+    text-align:center;
+    margin-top:50px;
+}
+
+.hidden{
+    display:none;
+}
+
+button{
+    cursor:pointer;
+    background-color:blueviolet;
+}
+
+#startBtn{
+    padding:15px 30px;
+    font-size:20px;
+}
+
+#hud{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    margin-bottom:30px;
+    font-size:24px;
+}
+
+#question{
+    font-size:48px;
+    margin:30px;
+}
+
+#answers{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+    max-width:500px;
+    margin:20px auto;
+}
+
+#answers button{
+    padding:20px;
+    font-size:28px;
+    border:none;
+    border-radius:10px;
+}
+
+#result{
+    margin-top:20px;
+    font-size:32px;
+    font-weight:bold;
+}

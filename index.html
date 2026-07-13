@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Subnet Runner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="menu">
+    <h1>Subnet Runner</h1>
+    <button id="startBtn">Spiel starten</button>
+</div>
+
+<div id="game" class="hidden">
+
+    <div id="hud">
+        <span>Punkte: <span id="score">0</span></span>
+        <span>Zeit: <span id="time">60</span></span>
+    </div>
+
+    <div id="questionBox">
+        <h2>CIDR Match</h2>
+        <div id="question"></div>
+    </div>
+
+    <div id="answers">
+        <button id="btnA"></button>
+        <button id="btnB"></button>
+        <button id="btnC"></button>
+        <button id="btnD"></button>  
+    </div>
+
+    <div id="result"></div>
+
+
+
+</div>
+
+<script src="game.js"></script>
+
+</body>
+</html>
