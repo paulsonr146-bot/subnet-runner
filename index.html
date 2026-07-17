@@ -9,13 +9,17 @@
 
 <div id="menu">
     <h1>Subnet Runner</h1>
-    <button id="startBtn">Spiel starten</button>
+    <button id="cidrBtn">CIDR Match</button>
+    <button id="networkBtn">Network Address</button>
+    <button id="broadcastBtn">Broadcast Address</button>
 </div>
 
 <div id="game" class="hidden">
 
     <div id="hud">
         <span>Punkte: <span id="score">0</span></span>
+        <span>Combo: <span id="combo">0</span></span>
+        <span>Highscore: <span id="highscore">0</span></span>
         <span>Zeit: <span id="time">60</span></span>
     </div>
 
@@ -37,7 +41,23 @@
 
 </div>
 
+<button id="binaryBtn">Binary -> Decimal</button>
+<button id="decimalBtn">Decimal -> Binary</button>
+
+<h2>Schwierigkeit</h2>
+<button id="easyBtn">Einfach</button>
+<button id="mediumBtn">Mittel</button>
+<button id="hardBtn">Schwer</button>
+
 <script src="game.js"></script>
+
+<div id="explanation"></div>
+
+<div id="gameOver" class="hidden">
+    <h2>Spiel vorbei!</h2>
+    <p>Dein Punktestand: <span id="finalScore"></span></p>
+    <button id="restartBtn">Neustarten</button>
+</div>
 
 </body>
 </html>
